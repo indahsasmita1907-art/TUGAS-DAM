@@ -1,14 +1,16 @@
-# Proyek Event Budaya Bali — dari Data Mentah sampai Dataset Final
-
-BIFP-243 Akuisisi dan Manajemen Data · Program Studi Informatika INSTIKI  
-Dosen: Dr. I Gede Totok Suryawan, S.Kom., M.T. · @igets.suryawan  
-
-**Disusun oleh:**  
-- **Nama:** Ni Putu Indahning Sasmita  
-- **NIM:** 2501010104  
-- **Email:** indahsasmita1907@gmail.com  
-
-> Seluruh data dalam proyek ini adalah **data contoh fiktif** untuk praktikum (tidak memuat data pribadi).
-
-## Struktur Proyek
-Folder dan berkas berikut dihasilkan secara berurutan dari proses transformasi (Pertemuan 9) hingga penyusunan dataset final dan dokumentasi (Pertemuan 10).
+╔═ Proyek_Event_Budaya_Bali/
+╠══ data/
+║   ╠══ interim/
+║   ║   ╚══ event_budaya_bersih.csv          [input awal]
+║   ╚══ processed/
+║       ╠══ event_budaya_transformed.csv     [hasil pertemuan 9]
+║       ╠══ dataset_event_budaya_v1.0.0.csv  [versi awal v1.0.0]
+║       ╚══ dataset_event_budaya_v1.0.1.csv  [versi patch v1.0.1]
+╠══ docs/
+║   ╠══ mapping_kategori.json                [normalisasi kategori]
+║   ╠══ scaler_params.json                   [scaling numerik]
+║   ╠══ catatan_transformasi.json            [catatan transformasi]
+║   ╠══ data_dictionary.csv                  [kamus data]
+║   ╠══ metadata.json                        [metadata & checksum]
+║   ╚══ CHANGELOG.md                         [riwayat versi]
+╚══ README.md                                [panduan proyek]
