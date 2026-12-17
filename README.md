@@ -7,7 +7,7 @@ Dosen: Dr. I Gede Totok Suryawan, S.Kom., M.T. · @igets.suryawan
 - **Nama:** Ni Putu Indahning Sasmita
 - **NIM:** 2501010104
 - **Email:** indahsasmita1907@gmail.com
-- **Program Studi:** Informatika (Konsentrasi Artificial Intelligence) — INSTIKI
+- **Program Studi:** Informatika — INSTIKI
 
 > Seluruh data dalam proyek ini adalah **data contoh fiktif** untuk keperluan praktikum (tidak memuat data pribadi).
 
