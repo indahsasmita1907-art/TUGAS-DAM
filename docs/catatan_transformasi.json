@@ -1,0 +1,24 @@
+{
+  "sumber": "event_budaya_bersih.xlsx",
+  "jumlah_kolom_awal": 10,
+  "jumlah_kolom_akhir": 26,
+  "kolom_baru": [
+    "jenis_tiket_raw",
+    "asal_pengunjung_raw",
+    "tahun",
+    "bulan",
+    "kuartal",
+    "hari",
+    "akhir_pekan",
+    "komentar_bersih",
+    "komentar_token",
+    "jumlah_kata",
+    "total_pendapatan",
+    "segmen_durasi",
+    "tiket_ma7",
+    "delta_tiket",
+    "pendapatan_minmax",
+    "pendapatan_z"
+  ],
+  "waktu_transformasi": "2026-12-17T16:39:53"
+}
